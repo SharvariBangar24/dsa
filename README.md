@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/SharvariBangar24/dsa/tree/master/0001-two-sum) |
 | [0011-container-with-most-water](https://github.com/SharvariBangar24/dsa/tree/master/0011-container-with-most-water) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/SharvariBangar24/dsa/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
+| [0036-valid-sudoku](https://github.com/SharvariBangar24/dsa/tree/master/0036-valid-sudoku) |
 | [0047-permutations-ii](https://github.com/SharvariBangar24/dsa/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/SharvariBangar24/dsa/tree/master/0049-group-anagrams) |
 | [0135-candy](https://github.com/SharvariBangar24/dsa/tree/master/0135-candy) |
@@ -115,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/SharvariBangar24/dsa/tree/master/0001-two-sum) |
 | [0003-longest-substring-without-repeating-characters](https://github.com/SharvariBangar24/dsa/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0012-integer-to-roman](https://github.com/SharvariBangar24/dsa/tree/master/0012-integer-to-roman) |
+| [0036-valid-sudoku](https://github.com/SharvariBangar24/dsa/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/SharvariBangar24/dsa/tree/master/0049-group-anagrams) |
 | [1207-unique-number-of-occurrences](https://github.com/SharvariBangar24/dsa/tree/master/1207-unique-number-of-occurrences) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/SharvariBangar24/dsa/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
@@ -167,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/SharvariBangar24/dsa/tree/master/0036-valid-sudoku) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/SharvariBangar24/dsa/tree/master/3898-find-the-degree-of-each-vertex) |
 ## Dynamic Programming
 |  |
