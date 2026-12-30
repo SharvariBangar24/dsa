@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/SharvariBangar24/dsa/tree/master/0036-valid-sudoku) |
 | [0047-permutations-ii](https://github.com/SharvariBangar24/dsa/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/SharvariBangar24/dsa/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/SharvariBangar24/dsa/tree/master/0128-longest-consecutive-sequence) |
 | [0135-candy](https://github.com/SharvariBangar24/dsa/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/SharvariBangar24/dsa/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0238-product-of-array-except-self](https://github.com/SharvariBangar24/dsa/tree/master/0238-product-of-array-except-self) |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0012-integer-to-roman](https://github.com/SharvariBangar24/dsa/tree/master/0012-integer-to-roman) |
 | [0036-valid-sudoku](https://github.com/SharvariBangar24/dsa/tree/master/0036-valid-sudoku) |
 | [0049-group-anagrams](https://github.com/SharvariBangar24/dsa/tree/master/0049-group-anagrams) |
+| [0128-longest-consecutive-sequence](https://github.com/SharvariBangar24/dsa/tree/master/0128-longest-consecutive-sequence) |
 | [1207-unique-number-of-occurrences](https://github.com/SharvariBangar24/dsa/tree/master/1207-unique-number-of-occurrences) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/SharvariBangar24/dsa/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SharvariBangar24/dsa/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -199,4 +201,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0047-permutations-ii](https://github.com/SharvariBangar24/dsa/tree/master/0047-permutations-ii) |
+## Union-Find
+|  |
+| ------- |
+| [0128-longest-consecutive-sequence](https://github.com/SharvariBangar24/dsa/tree/master/0128-longest-consecutive-sequence) |
 <!---LeetCode Topics End-->
