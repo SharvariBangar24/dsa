@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0135-candy](https://github.com/SharvariBangar24/dsa/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/SharvariBangar24/dsa/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0169-majority-element](https://github.com/SharvariBangar24/dsa/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/SharvariBangar24/dsa/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/SharvariBangar24/dsa/tree/master/0238-product-of-array-except-self) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/SharvariBangar24/dsa/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SharvariBangar24/dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -68,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/SharvariBangar24/dsa/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/SharvariBangar24/dsa/tree/master/0049-group-anagrams) |
 | [0169-majority-element](https://github.com/SharvariBangar24/dsa/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/SharvariBangar24/dsa/tree/master/0229-majority-element-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SharvariBangar24/dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0628-maximum-product-of-three-numbers](https://github.com/SharvariBangar24/dsa/tree/master/0628-maximum-product-of-three-numbers) |
 | [1051-height-checker](https://github.com/SharvariBangar24/dsa/tree/master/1051-height-checker) |
@@ -78,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/SharvariBangar24/dsa/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/SharvariBangar24/dsa/tree/master/0229-majority-element-ii) |
 | [1051-height-checker](https://github.com/SharvariBangar24/dsa/tree/master/1051-height-checker) |
 ## Bubble Sort
 |  |
@@ -124,6 +127,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/SharvariBangar24/dsa/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/SharvariBangar24/dsa/tree/master/0128-longest-consecutive-sequence) |
 | [0169-majority-element](https://github.com/SharvariBangar24/dsa/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/SharvariBangar24/dsa/tree/master/0229-majority-element-ii) |
 | [1207-unique-number-of-occurrences](https://github.com/SharvariBangar24/dsa/tree/master/1207-unique-number-of-occurrences) |
 | [1297-maximum-number-of-occurrences-of-a-substring](https://github.com/SharvariBangar24/dsa/tree/master/1297-maximum-number-of-occurrences-of-a-substring) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/SharvariBangar24/dsa/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -217,4 +221,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/SharvariBangar24/dsa/tree/master/0169-majority-element) |
+| [0229-majority-element-ii](https://github.com/SharvariBangar24/dsa/tree/master/0229-majority-element-ii) |
 <!---LeetCode Topics End-->
