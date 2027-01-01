@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0036-valid-sudoku](https://github.com/SharvariBangar24/dsa/tree/master/0036-valid-sudoku) |
 | [0047-permutations-ii](https://github.com/SharvariBangar24/dsa/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/SharvariBangar24/dsa/tree/master/0049-group-anagrams) |
+| [0053-maximum-subarray](https://github.com/SharvariBangar24/dsa/tree/master/0053-maximum-subarray) |
 | [0128-longest-consecutive-sequence](https://github.com/SharvariBangar24/dsa/tree/master/0128-longest-consecutive-sequence) |
 | [0135-candy](https://github.com/SharvariBangar24/dsa/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/SharvariBangar24/dsa/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -185,6 +186,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SharvariBangar24/dsa/tree/master/0005-longest-palindromic-substring) |
+| [0053-maximum-subarray](https://github.com/SharvariBangar24/dsa/tree/master/0053-maximum-subarray) |
 | [0062-unique-paths](https://github.com/SharvariBangar24/dsa/tree/master/0062-unique-paths) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/SharvariBangar24/dsa/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/SharvariBangar24/dsa/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
@@ -216,6 +218,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Divide and Conquer
 |  |
 | ------- |
+| [0053-maximum-subarray](https://github.com/SharvariBangar24/dsa/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/SharvariBangar24/dsa/tree/master/0169-majority-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
