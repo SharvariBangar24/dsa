@@ -40,6 +40,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0047-permutations-ii](https://github.com/SharvariBangar24/dsa/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/SharvariBangar24/dsa/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/SharvariBangar24/dsa/tree/master/0053-maximum-subarray) |
+| [0075-sort-colors](https://github.com/SharvariBangar24/dsa/tree/master/0075-sort-colors) |
 | [0128-longest-consecutive-sequence](https://github.com/SharvariBangar24/dsa/tree/master/0128-longest-consecutive-sequence) |
 | [0135-candy](https://github.com/SharvariBangar24/dsa/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/SharvariBangar24/dsa/tree/master/0150-evaluate-reverse-polish-notation) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0047-permutations-ii](https://github.com/SharvariBangar24/dsa/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/SharvariBangar24/dsa/tree/master/0049-group-anagrams) |
+| [0075-sort-colors](https://github.com/SharvariBangar24/dsa/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/SharvariBangar24/dsa/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/SharvariBangar24/dsa/tree/master/0229-majority-element-ii) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/SharvariBangar24/dsa/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -86,6 +88,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bubble Sort
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/SharvariBangar24/dsa/tree/master/0075-sort-colors) |
 | [1051-height-checker](https://github.com/SharvariBangar24/dsa/tree/master/1051-height-checker) |
 ## Prefix Sum
 |  |
@@ -159,6 +162,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/SharvariBangar24/dsa/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/SharvariBangar24/dsa/tree/master/0011-container-with-most-water) |
+| [0075-sort-colors](https://github.com/SharvariBangar24/dsa/tree/master/0075-sort-colors) |
 | [2161-partition-array-according-to-given-pivot](https://github.com/SharvariBangar24/dsa/tree/master/2161-partition-array-according-to-given-pivot) |
 | [2396-strictly-palindromic-number](https://github.com/SharvariBangar24/dsa/tree/master/2396-strictly-palindromic-number) |
 ## Brainteaser
@@ -225,4 +229,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/SharvariBangar24/dsa/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/SharvariBangar24/dsa/tree/master/0229-majority-element-ii) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/SharvariBangar24/dsa/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
